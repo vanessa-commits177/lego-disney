@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-12-01",
  "sets": [
   {
    "num": "30646",
@@ -986,7 +986,7 @@
    "name": "Stitch",
    "year": 2024,
    "launch_date": "2024-03-01",
-   "exit_date": "2026-12-31",
+   "exit_date": "2027-07-31",
    "rrp": 64.99,
    "new": {
     "count": null,
@@ -1106,7 +1106,7 @@
    "name": "Angel",
    "year": 2025,
    "launch_date": "2025-06-01",
-   "exit_date": "2027-12-31",
+   "exit_date": "2028-12-31",
    "rrp": 64.99,
    "new": {
     "count": null,
@@ -1386,7 +1386,7 @@
    "name": "Lucky & Penny 101 Dalmatians Puppies",
    "year": 2025,
    "launch_date": "2025-06-01",
-   "exit_date": "2027-12-31",
+   "exit_date": "2027-07-31",
    "rrp": 24.99,
    "new": {
     "count": null,
@@ -1546,7 +1546,7 @@
    "name": "WALL-E and EVE",
    "year": 2025,
    "launch_date": "2025-09-01",
-   "exit_date": "2027-12-31",
+   "exit_date": "2028-12-31",
    "rrp": 69.99,
    "new": {
     "count": null,
