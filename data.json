@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-08",
  "sets": [
   {
    "num": "30646",
@@ -87,6 +87,26 @@
    "year": 2026,
    "launch_date": "2026-01-01",
    "exit_date": "2026-12-31",
+   "rrp": null,
+   "new": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   },
+   "used": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   }
+  },
+  {
+   "num": "30745",
+   "name": "Anna's Sandwich Stand Visit",
+   "year": 2027,
+   "launch_date": "2027-01-01",
+   "exit_date": null,
    "rrp": null,
    "new": {
     "count": null,
@@ -2108,6 +2128,206 @@
    "launch_date": "2026-05-01",
    "exit_date": "2027-12-31",
    "rrp": 59.99,
+   "new": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   },
+   "used": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   }
+  },
+  {
+   "num": "43308",
+   "name": "Twirling Elsa & Snowgies",
+   "year": 2027,
+   "launch_date": null,
+   "exit_date": null,
+   "rrp": 9.99,
+   "new": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   },
+   "used": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   }
+  },
+  {
+   "num": "43309",
+   "name": "Twirling Olaf & Bruni",
+   "year": 2027,
+   "launch_date": null,
+   "exit_date": null,
+   "rrp": 9.99,
+   "new": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   },
+   "used": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   }
+  },
+  {
+   "num": "43310",
+   "name": "Aurora's Mini Castle",
+   "year": 2027,
+   "launch_date": null,
+   "exit_date": null,
+   "rrp": 19.99,
+   "new": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   },
+   "used": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   }
+  },
+  {
+   "num": "43311",
+   "name": "Jasmine's Mini Palace",
+   "year": 2027,
+   "launch_date": null,
+   "exit_date": null,
+   "rrp": 19.99,
+   "new": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   },
+   "used": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   }
+  },
+  {
+   "num": "43313",
+   "name": "Ariel's Magical Underwater Palace",
+   "year": 2027,
+   "launch_date": null,
+   "exit_date": null,
+   "rrp": 29.99,
+   "new": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   },
+   "used": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   }
+  },
+  {
+   "num": "43314",
+   "name": "Cats and Dogs Magical Castle Fun",
+   "year": 2027,
+   "launch_date": null,
+   "exit_date": null,
+   "rrp": 39.99,
+   "new": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   },
+   "used": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   }
+  },
+  {
+   "num": "43315",
+   "name": "Elsa and The Nokk's Adventure",
+   "year": 2027,
+   "launch_date": null,
+   "exit_date": null,
+   "rrp": 19.99,
+   "new": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   },
+   "used": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   }
+  },
+  {
+   "num": "43324",
+   "name": "Lady and the Tramp",
+   "year": 2027,
+   "launch_date": "2027-01-01",
+   "exit_date": null,
+   "rrp": 79.99,
+   "new": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   },
+   "used": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   }
+  },
+  {
+   "num": "43332",
+   "name": "Zootopia's Judy & Nick",
+   "year": 2027,
+   "launch_date": "2027-03-01",
+   "exit_date": null,
+   "rrp": 59.99,
+   "new": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   },
+   "used": {
+    "count": null,
+    "min": null,
+    "gone7": 0,
+    "gone30": 0
+   }
+  },
+  {
+   "num": "43340",
+   "name": "Sulley, Mike & Boo",
+   "year": 2027,
+   "launch_date": "2027-01-01",
+   "exit_date": null,
+   "rrp": 99.99,
    "new": {
     "count": null,
     "min": null,
